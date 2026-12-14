@@ -1,0 +1,18 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dataset: fetch with `python src/download_data.py` (not redistributed here)
+data/raw/
+
+# Copyrighted or private material kept locally only:
+# the publisher's copy of the reference paper (https://doi.org/10.1002/cpe.7865) and slide decks
+*.pdf
+*.pptx
+
+# OS / editor noise
+.DS_Store
+.vscode/
+.idea/
