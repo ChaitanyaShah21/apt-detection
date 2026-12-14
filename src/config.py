@@ -13,7 +13,7 @@ ID_COLUMNS = ["Flow ID", "Src IP", "Dst IP", "Src Port", "Timestamp"]
 LABEL_COLUMNS = ["Activity", "Stage", "Label", "source_file"]
 CATEGORICAL_COLUMNS = ["Protocol"]  # one-hot encoded ("creating dummy variables")
 
-TEST_SIZE = 0.30              # 70:30 split (the test set of 15,583 rows in Fig. 11 = 30%)
+TEST_SIZE = 0.30              # 70:30, as stated twice in the text (Algorithm 1 says 80:20)
 CORRELATION_THRESHOLD = 0.90  # Pearson filter
 MI_TOP_K = 30                 # mutual-information top-30 features
 
