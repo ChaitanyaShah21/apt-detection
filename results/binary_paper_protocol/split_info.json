@@ -1,0 +1,98 @@
+{
+  "experiment": "binary_paper_protocol",
+  "target": "Label",
+  "protocol": "paper",
+  "class_names": [
+    "Benign",
+    "APT"
+  ],
+  "features_selected": [
+    "Dst Port",
+    "Bwd Init Win Bytes",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Bwd Packet Length Max",
+    "Fwd Packet Length Max",
+    "Flow Duration",
+    "Total Length of Bwd Packet",
+    "Fwd Packets/s",
+    "Bwd IAT Mean",
+    "Total Length of Fwd Packet",
+    "Bwd IAT Min",
+    "Flow IAT Max",
+    "Fwd Packet Length Mean",
+    "Bwd IAT Total",
+    "Flow IAT Std",
+    "Fwd IAT Mean",
+    "Flow Bytes/s",
+    "Fwd Packet Length Std",
+    "Protocol_6",
+    "Total Fwd Packet",
+    "Bwd IAT Std",
+    "Bwd Packet Length Min",
+    "Packet Length Min",
+    "Fwd Packet Length Min",
+    "Down/Up Ratio",
+    "SYN Flag Count",
+    "Idle Std",
+    "Active Mean",
+    "Active Std"
+  ],
+  "n_after_correlation": 36,
+  "mutual_information": {
+    "Dst Port": 0.504364,
+    "Bwd Init Win Bytes": 0.45259,
+    "Flow Packets/s": 0.387914,
+    "Flow IAT Mean": 0.377597,
+    "Bwd Packet Length Max": 0.376847,
+    "Fwd Packet Length Max": 0.374219,
+    "Flow Duration": 0.369043,
+    "Total Length of Bwd Packet": 0.361219,
+    "Fwd Packets/s": 0.359478,
+    "Bwd IAT Mean": 0.341875,
+    "Total Length of Fwd Packet": 0.341038,
+    "Bwd IAT Min": 0.337437,
+    "Flow IAT Max": 0.33296,
+    "Fwd Packet Length Mean": 0.32654,
+    "Bwd IAT Total": 0.321861,
+    "Flow IAT Std": 0.302748,
+    "Fwd IAT Mean": 0.278436,
+    "Flow Bytes/s": 0.255917,
+    "Fwd Packet Length Std": 0.245808,
+    "Protocol_6": 0.230417,
+    "Total Fwd Packet": 0.225083,
+    "Bwd IAT Std": 0.221654,
+    "Bwd Packet Length Min": 0.202878,
+    "Packet Length Min": 0.182598,
+    "Fwd Packet Length Min": 0.167234,
+    "Down/Up Ratio": 0.159554,
+    "SYN Flag Count": 0.113295,
+    "Idle Std": 0.084355,
+    "Active Mean": 0.082119,
+    "Active Std": 0.072349,
+    "Protocol_0": 0.028256,
+    "Bwd PSH Flags": 0.027678,
+    "ACK Flag Count": 0.012032,
+    "FIN Flag Count": 0.009951,
+    "RST Flag Count": 0.004371,
+    "CWR Flag Count": 0.0
+  },
+  "class_counts": {
+    "original": {
+      "Benign": 62463,
+      "APT": 18980
+    },
+    "after_smote_tomek": {
+      "Benign": 61101,
+      "APT": 61101
+    },
+    "train": {
+      "Benign": 42770,
+      "APT": 42771
+    },
+    "test": {
+      "Benign": 18331,
+      "APT": 18330
+    }
+  }
+}
