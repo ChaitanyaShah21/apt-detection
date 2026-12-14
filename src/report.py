@@ -19,7 +19,7 @@ from preprocessing import clean
 
 FIG_DIR = config.RESULTS_DIR / "figures"
 
-# Reference palette (dataviz skill): light surface, text tokens, validated categorical slots.
+# Palette: light surface, three text greys and colour-blind-safe series colours.
 SURFACE, INK, INK_2, MUTED = "#fcfcfb", "#0b0b0b", "#52514e", "#898781"
 GRID, BASELINE, DEEMPH = "#e1e0d9", "#c3c2b7", "#c3c2b7"
 SERIES = ["#2a78d6", "#eb6834", "#1baf7a"]
