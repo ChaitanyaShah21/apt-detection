@@ -1,0 +1,20 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      # The unit tests run on small synthetic flows and never import PyTorch,
+      # so CI skips the ~200 MB torch wheel.
+      - run: grep -v '^torch' requirements.txt > ci-requirements.txt
+      - run: pip install -r ci-requirements.txt pytest
+      - run: pytest
